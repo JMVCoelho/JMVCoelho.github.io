@@ -42,7 +42,7 @@ My current research focuses on dense retrieval and deep search systems, includin
       <div class="row">
         <div class="col col-sm-2 abbr"><span class="recent-date">Jun 2026</span></div>
         <div class="col-sm-8">
-          <div class="title"><a href="https://arxiv.org/abs/2606.10709">Effective Reinforcement Learning for Agentic Search by Recycling Zero-Variance Queries During Training</a></div>
+          <div class="title"><a href="https://arxiv.org/abs/2606.10709">Mitigating Zero-Variance Groups via Query Recycling for Agentic Search Training</a></div>
           <div class="periodical">Returning zero-variance queries to the training pool for later resampling makes GRPO training of search agents more effective, with a 1.7B agent matching prior systems of up to 7B parameters.</div>
         </div>
       </div>
